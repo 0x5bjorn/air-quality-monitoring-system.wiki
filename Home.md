@@ -8,6 +8,8 @@ This wiki is in construction.
 
 ### What Is AQMS?
 
+Air Quality Monitoring System (AQMS) is a monitoring system concentrated on recording, storing, processing and visualizing sensor data of major air pollutant gases in Bishkek, Kyrgyzstan.
+
 ### What Is AQMS For? What Problem It Solves?
 
 ### What Design Principles Underlie AQMS?
