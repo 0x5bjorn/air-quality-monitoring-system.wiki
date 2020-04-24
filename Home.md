@@ -22,4 +22,4 @@ Air pollution processes require control and monitoring in order to assess air qu
 
 ### References
 
-1. World Health Organization. "Ambient air pollution: A global assessment of exposure and burden of disease." (2016).
+ - World Health Organization. "Ambient air pollution: A global assessment of exposure and burden of disease." (2016).
