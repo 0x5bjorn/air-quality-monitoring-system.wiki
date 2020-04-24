@@ -17,6 +17,7 @@ InfluxDB uses SQL-like syntax language called InfluxQL to write queries. Additio
 
 ### Chronograf/Grafana
 Chronograf is a user interface tool for real-time data visualization that uses dashboards. It contains templates that provide easy experience at the beginning of the utilization. It also allows to build dashboards from scratch and customize them at will. In addition, Chronograf offers administrative and security options like dashboard and connection management and authentication controls.
+
 Grafana is an open-source visualization tool developed by Grafana Labs and is widely used with TSDBs like InfluxDB as an altenative to Chronograf. Grafana similarly to Chronograf provides a dashboarding solution for visualising metrics.
 
 ### Kapacitor
