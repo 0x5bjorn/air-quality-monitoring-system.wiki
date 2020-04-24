@@ -4,7 +4,7 @@ Sensor node is a combination of the multiple sensor modules, transceiver module,
 
 ![Sensor node structure](https://user-images.githubusercontent.com/39553131/80059565-213fe400-854e-11ea-9c5d-fa440d95b568.png)
 
-The collected data from sensors is directly or via other sensor nodes transmitted to the base station. The structure of the base station is similar to the sensor node however with a few changes. The base station does not contain sensor modules, on the other hand it has a WiFi module which is used to connect to the Internet (Figure 1). Transceiver module is required for the base station to communicate to and receive readings from the sensor nodes. The power supply source of the base station is not battery-based since it is intended to be powered by cable. The base station is responsible for gathering all accumulated data from sensor nodes and storing them in the database.
+The collected data from sensors is directly or via other sensor nodes transmitted to the base station. The structure of the base station is similar to the sensor node however with a few changes. The base station does not contain sensor modules, on the other hand it has a WiFi module which is used to connect to the Internet. Transceiver module is required for the base station to communicate to and receive readings from the sensor nodes. The power supply source of the base station is not battery-based since it is intended to be powered by cable. The base station is responsible for gathering all accumulated data from sensor nodes and storing them in the database.
 
 ## Sensors
 ### Table of sensors
