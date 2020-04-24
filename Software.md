@@ -25,7 +25,7 @@ Kapacitor is a real-time data and metrics processing engine for InfluxDB. It is 
 ## Virtualization
 Each component of the data management architecture runs as a separate container with the help of Docker technology. Docker is a virtualization technology that allows to build, run, manage, secure applications by using lightweight and portable containers. Containers are equivalent to the virtual machines however with the main difference being in the way they are virtualized. Containers run at the operating system level while virtual machines (VM) at the hardware level as shown in Figure 12. This difference results in containers being more efficient than hypervisors in terms of system resources utilization because multiple VMs require huge amounts of resources (RAM, CPU, etc.). Another advantage of containers over VMs is that they are easy to create, run, ship, destroy due to them being cheap and lightweight. For those reasons, it was decided to docker technology for creating, running and testing each of the components of the data management part.
 ![Difference of containers and virtual machines](https://user-images.githubusercontent.com/39553131/80180501-b1e8f380-8624-11ea-9d7a-124e7b1b97f9.png)
-Image source[source](https://www.docker.com/resources/what-container)
+[Image source](https://www.docker.com/resources/what-container)
 
 ## References
  -  Light, Roger. "Mosquitto: server and client implementation of the MQTT protocol." Journal of Open Source Software 2, no. 13 (2017): 265.
