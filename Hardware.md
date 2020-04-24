@@ -9,8 +9,12 @@ The collected data from sensors is directly or via other sensor nodes transmitte
 ## Sensors
 ### Table of sensors
 ![Table of sensors](https://user-images.githubusercontent.com/39553131/79049097-49247300-7c43-11ea-94fe-23d3416c0cf1.png)
+
 ## Transceiver modules
 ### Table of Wireless transceiver modules
 ![Table of Wireless modules](https://user-images.githubusercontent.com/39553131/79049086-390c9380-7c43-11ea-96cb-3f190082a85c.png)
 
+The devices used in the development of prototype are NodeMCU devices which is a low-cost open source single-board with a built-in microcontroller that runs on ESP8266 Wi-Fi module which is produced by Espressif Systems. It is a highly integrated Wi-Fi SoC (System on Chip) solution with a reliable performance and efficient power usage. It contains an integrated high-speed cache which increases the system performance and optimizes the system memory. ESP8266EX integrates antenna switches, RF balun, power amplifier, low noise receive amplifier, filters and power management modules. It’s key features include: support 802.11 b/g/n, 802.11 n support (2.4 GHz), up to 72.2 Mbps, defragmentation, automatic beacon monitoring, antenna diversity, Station/SoftAP/SoftAP+Station modes. Espressif Systems’ Smart Connectivity Platform (ESCP) enables sophisticated features: fast switch between sleep and wake-up modes for energy-efficiency; adaptive radio biasing for low-power operations, advanced signal processing, spur cancellation and RF coexistence mechanisms for common cellular, Bluetooth, DDR, LVDS, LCD interference mitigation.
+
 ## References
+ - Espressif Systems. “ESP8266EX Datasheet”, Datasheet, 2019. URL: https://www.espressif.com/en/products/hardware/esp8266ex/overview.
