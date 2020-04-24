@@ -6,11 +6,15 @@ WSNs consist of sensor nodes which are embedded devices that include a sensor, m
  - Accuracy, the opportunity to use a large number of diverse sensors leads to the coverage of large areas improving the accuracy in data.
 Other key features of WSN utilization involve the ability to schedule work of the WSN system, mitigation of human interaction with the system to lower the rate of failures and problems related to human interruption, the ability to function in harsh environments if applicable and necessary.
 
-## Routing algorithm/protocol
-## Topology
+## Topology and Routing algorithm/protocol
+
+The goal of the communication system was to implement a mesh network structure for sensor nodes. Mesh network has an interlaced structure which means that nodes in the network have many or all connections with other nodes depending on the type of the mesh network (Figure 4). Full mesh is a type where each node is directly connected to other nodes while partial mesh refers to the one where some nodes might have only a few or one connections. Multiple interconnections enable the ability of multihop data transmission where a node in the case of being in a further distance from the destination than the communication range would forward data to another node, an intermediate one, that is in a closer distance to the destination. This scenario would repeat until the data would not reach the desired point. The main advantages of the mesh network topology are redundancy and scalability. Redundancy refers to the ability of a network to work when one of the nodes would fail. In that case the nodes that used the failed one as an intermediate node, would use other nodes that they connected to for data forwarding. This is possible because of multiple interconnections of nodes. The scalability option provided by the mesh structure allows the network to extend by increasing the number of nodes in it without damaging the network itself.
+
 ### References
-Galar, Diego, and Uday Kumar. EMaintenance: Essential electronic tools for efficiency. Academic Press, 2017.
+
+ - Galar, Diego, and Uday Kumar. EMaintenance: Essential electronic tools for efficiency. Academic Press, 2017.
 Martinez, Kirk, Jane K. Hart, and Royan Ong. "Environmental sensor networks." Computer 37, no. 8 (2004): 50-56.
-Mainwaring, Alan, David Culler, Joseph Polastre, Robert Szewczyk, and John Anderson. "Wireless sensor networks for habitat monitoring." In Proceedings of the 1st ACM international workshop on Wireless sensor networks and applications, pp. 88-97. 2002.
-Pathan, A-SK, Choong Seon Hong, and Hyung-Woo Lee. "Smartening the environment using wireless sensor networks in a developing country." In 2006 8th International Conference Advanced Communication Technology, vol. 1, pp. 5-pp. IEEE, 2006.
-Matin, Mohammad Abdul, and M. M. Islam. "Overview of wireless sensor network." Wireless Sensor Networks-Technology and Protocols (2012): 1-3.
+ - Mainwaring, Alan, David Culler, Joseph Polastre, Robert Szewczyk, and John Anderson. "Wireless sensor networks for habitat monitoring." In Proceedings of the 1st ACM international workshop on Wireless sensor networks and applications, pp. 88-97. 2002.
+ - Pathan, A-SK, Choong Seon Hong, and Hyung-Woo Lee. "Smartening the environment using wireless sensor networks in a developing country." In 2006 8th International Conference Advanced Communication Technology, vol. 1, pp. 5-pp. IEEE, 2006.
+
+ - Matin, Mohammad Abdul, and M. M. Islam. "Overview of wireless sensor network." Wireless Sensor Networks-Technology and Protocols (2012): 1-3.
